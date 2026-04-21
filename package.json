@@ -1,0 +1,11 @@
+{
+  "name": "boostgram",
+  "version": "1.0.0",
+  "description": "Instagram SMM reseller site",
+  "dependencies": {
+    "stripe": "^14.0.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
